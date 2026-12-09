@@ -1,0 +1,9 @@
+scenario_id,scenario_name,approach,model_type,path_length,navigation_time,collision_count,replan_count,min_clearance,prediction_mae,prediction_rmse,reached_goal
+1,Scenario 1: Static Environment,Traditional A*,None,1297.45,16.12,0,0,999.0,0.0,0.0,True
+1,Scenario 1: Static Environment,AdaptNav,Random Forest Regressor,1297.45,16.12,0,0,999.0,0.0,0.0,True
+2,Scenario 2: Single Crossing Obstacle,Traditional A*,None,610.94,8.2,1,2,-6.0,0.0,0.0,True
+2,Scenario 2: Single Crossing Obstacle,AdaptNav,Random Forest Regressor,610.15,8.56,1,3,-5.59,38.91,45.51,True
+3,Scenario 3: Multiple Moving Obstacles,Traditional A*,None,952.24,14.12,2,4,-23.22,0.0,0.0,True
+3,Scenario 3: Multiple Moving Obstacles,AdaptNav,Random Forest Regressor,968.34,17.08,1,9,-9.38,40.93,48.33,True
+4,Scenario 4: Complex Dynamic Drift,Traditional A*,None,1273.73,32.08,5,9,-10.52,0.0,0.0,True
+4,Scenario 4: Complex Dynamic Drift,AdaptNav,Random Forest Regressor,833.01,27.44,6,41,-26.0,19.28,36.57,True
